@@ -1,5 +1,5 @@
 ---
-description: See what other projects, clients, Rust and research changed, and decide what ramdb does about it.
+description: See what other projects, clients, Rust and research changed, and decide what Argali does about it.
 argument-hint: [project | "all"]
 ---
 Use the `upstream-scout` agent on: $ARGUMENTS (default: all).

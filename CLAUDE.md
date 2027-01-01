@@ -1,4 +1,4 @@
-# ramdb: agent contract
+# Argali: agent contract
 
 In-memory data store in Rust. Redis protocol, thread per core, one engine from unit test to cluster. MIT.
 **Stage: docs only. Do not scaffold code, CI or scripts until asked.**
@@ -9,7 +9,7 @@ In-memory data store in Rust. Redis protocol, thread per core, one engine from u
 - Say what you ran and what it printed. Say what you did not check.
 
 ## Which doc wins
-1. `docs/spec/`: what ramdb must do. Rules have IDs (`DUR-3`). Cite the ID in code, tests and reviews.
+1. `docs/spec/`: what Argali must do. Rules have IDs (`DUR-3`). Cite the ID in code, tests and reviews.
 2. `docs/idea/`: why, candidates, research. Never binding.
 3. Rules marked `P` are proposals. The owner has not accepted them yet; do not present one as decided.
 

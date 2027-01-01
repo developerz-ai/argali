@@ -1,21 +1,21 @@
 # 🧑‍💻 Developer and CI experience
 
-**Running `ramdb` with no config gives a working server on port 6379, bound to localhost.** Everything else is optional and lives in one TOML file.
+**Running `argali` with no config gives a working server on port 6379, bound to localhost.** Everything else is optional and lives in one TOML file.
 
 ## Commands
 
 | Command | Does | Ships |
 |---|---|---|
-| `ramdb` | Starts with settings tuned to the machine or container | 0.1 |
-| `ramdb dev` | Starts or joins one shared dev server, creates this folder's project on first use, prints its `REDIS_URL`, and stops when idle | 0.1 |
-| `ramdb run -- npm test` | Runs a command against a throwaway database, then deletes it | 0.1 |
-| `ramdb --mode cache --memory 4gb` | Covers most production setups | 0.1 |
-| `ramdb ls` | Lists projects with memory, keys and last use | 0.1 |
-| `ramdb fork main` | Copies another branch's data instantly, sharing memory until it changes | 0.3 |
-| `ramdb reset` | Restores the project's seed data | 0.3 |
-| `ramdb join <host>` | Joins a cluster | 0.4 |
-| `ramdb import redis://host` | Copies live data from Redis or Valkey | Not set |
-| `ramdb doctor` | Finds problems and prints the fix | Not set |
+| `argali` | Starts with settings tuned to the machine or container | 0.1 |
+| `argali dev` | Starts or joins one shared dev server, creates this folder's project on first use, prints its `REDIS_URL`, and stops when idle | 0.1 |
+| `argali run -- npm test` | Runs a command against a throwaway database, then deletes it | 0.1 |
+| `argali --mode cache --memory 4gb` | Covers most production setups | 0.1 |
+| `argali ls` | Lists projects with memory, keys and last use | 0.1 |
+| `argali fork main` | Copies another branch's data instantly, sharing memory until it changes | 0.3 |
+| `argali reset` | Restores the project's seed data | 0.3 |
+| `argali join <host>` | Joins a cluster | 0.4 |
+| `argali import redis://host` | Copies live data from Redis or Valkey | Not set |
+| `argali doctor` | Finds problems and prints the fix | Not set |
 
 ## Many projects, one server
 
@@ -27,10 +27,10 @@
 | DEV-4 | Every git worktree gets its own data | O | Two worktrees of one repository |
 | DEV-5 | Unused projects sleep to disk and wake on the next connection (0.3) | O | Idle memory with 100 sleeping projects |
 | DEV-6 | One project's runaway loop cannot starve the others | O | p99 of project B while A loops |
-| DEV-7 | A committed `ramdb.toml` holds mode, limits and seed data, so a new teammate runs one command | O | Fresh clone test |
+| DEV-7 | A committed `argali.toml` holds mode, limits and seed data, so a new teammate runs one command | O | Fresh clone test |
 | DEV-8 | Containers reach the same server through an opt-in listener on the Docker network | O | Compose test |
-| DEV-9 | `ramdb run` deletes its database even if the command crashes or is killed | P | Kill it at random |
-| DEV-10 | Two `ramdb dev` started at once end with one server | P | Start 20 together |
+| DEV-9 | `argali run` deletes its database even if the command crashes or is killed | P | Kill it at random |
+| DEV-10 | Two `argali dev` started at once end with one server | P | Start 20 together |
 | DEV-11 | Commands that print for people also take `--json` | P | Snapshot tests |
 
 ## Built for tests
@@ -46,7 +46,7 @@
 
 | ID | Rule | Src | Proof |
 |---|---|---|---|
-| DEV-20 | Fake clock and fault injection are disabled unless the server starts with `ramdb dev` or `--test` | O | Commands refused in a normal server |
+| DEV-20 | Fake clock and fault injection are disabled unless the server starts with `argali dev` or `--test` | O | Commands refused in a normal server |
 | DEV-21 | Moving the fake clock fires everything due, in order, before the command returns | P | TTL, queue and schedule tests |
 | DEV-22 | A new namespace is usable in under 1 ms | P | Benchmark |
 

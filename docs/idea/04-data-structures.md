@@ -132,4 +132,4 @@ Small collections are one compact block; large ones graduate to a primitive. Thr
 | [Space-saving or HeavyKeeper](https://www.usenix.org/conference/atc18/presentation/gong) sketch | Hot key detection, Top-K | Fixed memory, constant time per command |
 | [HDR histogram](https://github.com/HdrHistogram/HdrHistogram) per shard | Latency percentiles | Fixed memory, merged on read |
 | Seqlock or [left-right](https://docs.rs/left-right) cell | Hot key copies, routing tables | Readers write nothing shared |
-| Copy-on-write segment references | `ramdb fork`, snapshots | A fork shares segments until one side writes |
+| Copy-on-write segment references | `argali fork`, snapshots | A fork shares segments until one side writes |

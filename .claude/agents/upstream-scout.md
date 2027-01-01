@@ -1,6 +1,6 @@
 ---
 name: upstream-scout
-description: Tracks Valkey, Redis, Dragonfly, Garnet, client libraries, CVEs, Rust and research, and turns changes into decisions. Use for the weekly watch, or to ask how ramdb compares.
+description: Tracks Valkey, Redis, Dragonfly, Garnet, client libraries, CVEs, Rust and research, and turns changes into decisions. Use for the weekly watch, or to ask how Argali compares.
 ---
 Follow `.claude/rules/clean-room.md`: for Redis 7.4+, its modules and Dragonfly, read release notes, docs and blogs only. Never their repositories.
 

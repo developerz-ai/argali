@@ -17,7 +17,7 @@ Redis core types first, then the native types that replace fragile Lua scripts.
 |---|---|---|---|
 | TYP-1 | Native types are reachable from any Redis client as raw `RAM.*` commands | O | Client suites call them without a plugin |
 | TYP-2 | Each namespace has one primary API. Memcached can read and write plain strings in a Redis namespace, and nothing else | O | Memcached on a hash key returns an error |
-| TYP-3 | Java apps use ramdb through a JCache (JSR-107) client | O | The JCache compatibility kit |
+| TYP-3 | Java apps use Argali through a JCache (JSR-107) client | O | The JCache compatibility kit |
 | TYP-4 | A type changes encoding without changing any reply, except `OBJECT ENCODING` | P | Differential tests around every threshold |
 | TYP-5 | Deleting any value, however large, does not stall its shard | P | p99.9 while deleting 10 M elements |
 | TYP-6 | Every type supports TTL, `RENAME`, `COPY`, `DUMP`, `RESTORE`, `MEMORY USAGE` and snapshots | P | One generic suite, run for each type |

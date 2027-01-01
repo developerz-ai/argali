@@ -24,14 +24,14 @@ The log ships in 0.3 and `durable` in 0.5. Before that: [Q6](../idea/08-open-que
 | DUR-7 | Torn tail: drop it. Damage before the tail: stop, and repair from a replica or ask the operator | P | Simulator corrupts both |
 | DUR-8 | Recovery is safe to interrupt and repeat | P | Crash during recovery |
 | DUR-9 | The log holds effects, not commands, so replay is deterministic | P | State hash after replay equals the original |
-| DUR-10 | File formats carry a version. A newer ramdb reads every older 1.x format | P | Stored files from each release, read in CI |
+| DUR-10 | File formats carry a version. A newer Argali reads every older 1.x format | P | Stored files from each release, read in CI |
 | DUR-11 | A full disk refuses writes and keeps serving reads. Space freed resumes writes | P | Simulator |
 | DUR-12 | Changing a namespace's mode is explicit, and says what becomes possible to lose | P | CLI test |
 
 ## What `durable` does not promise
 
 - On a single node, the disk is the only copy. Losing it loses the data.
-- It trusts the drive to honour flushes. `ramdb doctor` warns about drives known not to.
+- It trusts the drive to honour flushes. `argali doctor` warns about drives known not to.
 
 ## Flash tiering
 

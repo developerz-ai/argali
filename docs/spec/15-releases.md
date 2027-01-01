@@ -4,10 +4,10 @@
 
 | Release | Adds | Gate |
 |---|---|---|
-| 0.1 | Simulator, shard runtime, core types, `ramdb dev`, embedded library, test features | Differential tests clean on core types |
+| 0.1 | Simulator, shard runtime, core types, `argali dev`, embedded library, test features | Differential tests clean on core types |
 | 0.2 | Cross-shard transactions, Lua, streams, Memcached, built-in UI | BullMQ and the main clients pass unmodified |
 | 0.3 | Log, snapshots, `store` mode, native queue, limiter, lock and scheduler | Simulated crashes never lose more than promised |
-| 0.4 | Replication, cluster, live resharding, ramdb Console | Jepsen-style tests pass |
+| 0.4 | Replication, cluster, live resharding, Argali Console | Jepsen-style tests pass |
 | 0.5 | `durable` mode, flash tiering, JSON, sketches, time series | No acknowledged write lost in simulation |
 | 0.6 | Vectors, search, semantic cache | Recall and speed match Redis |
 | 1.0 | Stable file format and API | All targets met, and 3 outside production users |
@@ -26,7 +26,7 @@ Proposed. Each step is useful to the next.
 5. Differential test harness against Valkey.
 6. Ordered tree, then hashes, lists, sets, sorted sets.
 7. Scheduler core for multi-key commands ([Q7](../idea/08-open-questions.md#gaps-and-conflicts-in-the-founding-spec)), pub/sub.
-8. Namespaces, `ramdb dev`, `ramdb run`, fake clock, fault injection.
+8. Namespaces, `argali dev`, `argali run`, fake clock, fault injection.
 9. Embedded library and the C ABI.
 
 ## Rules

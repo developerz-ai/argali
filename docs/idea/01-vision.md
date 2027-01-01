@@ -60,4 +60,19 @@ Use these words, in docs and in code.
 | **env** | The traits for time, disk, network and randomness. Real in production, simulated in tests |
 | **seed** | The number that reproduces a simulator run exactly |
 
+## The name
+
+**Argali**, chosen 2027-01-01. The [argali](https://en.wikipedia.org/wiki/Argali) is the largest wild sheep, so its male is the biggest ram there is. Write `Argali` in prose and `argali` for the command, the crate and the config file. Native commands keep the `RAM.*` prefix.
+
+The founding spec used a working title that a [similar database](https://github.com/thruputchain/ramdb) had just published on crates.io.
+
+| Where | Name to use | State on 2027-01-01 |
+|---|---|---|
+| crates.io, npm | `argali`, with `argali-*` for parts | Free |
+| PyPI | `argalidb` | Free. `argali` is a data analysis package, last released in 2020 |
+| Docker Hub, GitHub organization | `argalidb` | Free. `argali` is taken on both |
+| Domain | `argali.io`, `argali.ai` or `argali.sh` | No registration found. `.com` and `.dev` are taken |
+
+Nothing is reserved until it is registered. A trademark search by a professional is still needed before 1.0: the one computer-goods mark found in the United States, serial number 75632494, is listed as dead by a third-party index. Confirm it with the [USPTO](https://tsdr.uspto.gov/).
+
 Success metrics and how they are measured: [performance spec](../spec/12-performance.md).

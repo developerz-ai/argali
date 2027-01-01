@@ -19,7 +19,7 @@
 |---|---|---|---|
 | RUN-1 | Own thread-per-core runtime. No Tokio on the data path | O | Dependency check on engine crates |
 | RUN-2 | If io_uring is unavailable, fall back to epoll automatically. macOS uses kqueue | O | CI runs the suite with io_uring blocked |
-| RUN-3 | `ramdb doctor` and the startup log say which backend runs, and why | P | Test under a restrictive seccomp profile |
+| RUN-3 | `argali doctor` and the startup log say which backend runs, and why | P | Test under a restrictive seccomp profile |
 | RUN-4 | A shard never blocks: no blocking system call, lock or sleep | P | Simulator stall check; watchdog in debug builds |
 | RUN-5 | Work longer than its time slice yields and continues later. Commands stay atomic to clients while they yield | P | p99.9 of `GET` while a large `ZUNIONSTORE` runs |
 | RUN-6 | Every queue is bounded. When full, stop reading from clients | P | Simulator with a stalled shard; memory stays flat |

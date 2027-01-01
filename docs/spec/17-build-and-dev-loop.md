@@ -2,7 +2,7 @@
 
 **An agent checks its work dozens of times per task, so the loop must take seconds. A release is built once, so it may take minutes.** Nothing here exists yet: it lands with the first code.
 
-For people who *work on* ramdb. People who *use* it: [developer experience](09-developer-experience.md).
+For people who *work on* Argali. People who *use* it: [developer experience](09-developer-experience.md).
 
 ## Rules
 

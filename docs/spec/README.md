@@ -1,6 +1,6 @@
 # 📐 Spec
 
-What ramdb must do. Binding. Why it is so: [idea](../idea/README.md).
+What Argali must do. Binding. Why it is so: [idea](../idea/README.md).
 
 | Doc | Prefix | Owns |
 |---|---|---|

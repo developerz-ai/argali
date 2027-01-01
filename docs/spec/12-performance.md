@@ -34,7 +34,7 @@ All the others, with when they pay and when they hurt: [tricks](../idea/06-trick
 | PRF-1 | Every published number comes with the command, machine, kernel, versions, settings and raw data | P | Report template |
 | PRF-2 | Load is open-loop and latency is measured from the intended send time | P | Stall the server on purpose: the report must show it |
 | PRF-3 | Comparisons run both servers on the same machine on the same day, each with its recommended settings | P | Scripts are public |
-| PRF-4 | Publish where ramdb loses | P | Review |
+| PRF-4 | Publish where Argali loses | P | Review |
 | PRF-5 | A regression over 3% blocks the merge | O | See below |
 | PRF-6 | The load generator is not the bottleneck: it runs on another machine or separate cores, and its own limit is stated | P | Calibration run |
 

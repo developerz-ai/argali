@@ -59,4 +59,4 @@ Proposed. Dependencies point down only.
 | `env-real` | io_uring, epoll, kqueue, files | I/O |
 | `sim` | The simulator | No |
 
-Names on crates.io are blocked by [the name question](../idea/08-open-questions.md#the-name).
+Published names and prefixes: [the name](../idea/01-vision.md#the-name).

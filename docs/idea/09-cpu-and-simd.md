@@ -45,7 +45,7 @@ A 2,048-entry TLB covers 8 MB with 4 KB pages and 4 GB with 2 MB pages. Random l
 
 - Use `madvise(MADV_HUGEPAGE)` on the table and large slabs only. The kernel docs [describe the trade](https://docs.kernel.org/admin-guide/mm/transhuge.html): fewer misses, but bigger page-fault spikes and wasted memory on sparse regions.
 - The dev profile uses none, or the 10 MB idle target is gone.
-- Redis users turn huge pages off because `fork()` then copies 2 MB at a time. ramdb never forks, so that reason does not apply.
+- Redis users turn huge pages off because `fork()` then copies 2 MB at a time. Argali never forks, so that reason does not apply.
 
 ### NUMA and core placement
 

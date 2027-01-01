@@ -1,6 +1,6 @@
 # 🔧 Long-term maintenance
 
-**The [developerz.ai](https://developerz.ai) maintainer bot, dz, keeps ramdb healthy and current for years. People keep the decisions that can lose data.** Proposed in full, except where marked `O`.
+**The [developerz.ai](https://developerz.ai) maintainer bot, dz, keeps Argali healthy and current for years. People keep the decisions that can lose data.** Proposed in full, except where marked `O`.
 
 ## Who decides
 

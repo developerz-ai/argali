@@ -11,7 +11,7 @@
 | Failover | Automatic. In `cache` and `store`, writes not yet replicated can be lost |
 | Resharding | Slots move live and switch owner atomically |
 | Large keys | Big sets and sorted sets can split across cores on one node |
-| Joining | `ramdb join <host>`, then automatic rebalancing |
+| Joining | `argali join <host>`, then automatic rebalancing |
 
 ## Rules
 

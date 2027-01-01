@@ -2,9 +2,9 @@
 
 ## Two dashboards
 
-There are two because Ultimate needs Bun and Postgres, and the ramdb binary must need nothing.
+There are two because Ultimate needs Bun and Postgres, and the Argali binary must need nothing.
 
-| | Built-in UI | ramdb Console |
+| | Built-in UI | Argali Console |
 |---|---|---|
 | Built with | Static SolidJS, inside the binary | [Ultimate](https://github.com/developerz-ai/ultimate): Bun, Postgres, SolidJS |
 | For | One developer, one node or cluster | Teams running several clusters |

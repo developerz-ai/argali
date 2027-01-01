@@ -6,25 +6,10 @@ Work proceeds on the assumption in the last column. The owner decides; the answe
 
 | # | Question | Found so far, 2027-01-01 | Assumption |
 |---|---|---|---|
-| Q1 | Is the name `ramdb` usable? | **Mostly taken, and by a close neighbour.** See [below](#the-name) | Working title until the owner picks |
 | Q2 | MIT alone, or MIT and Apache-2.0 together? | Apache-2.0 adds an explicit patent grant, and the pair is common for Rust crates. Changing later needs every contributor's consent | MIT alone, as the spec says. Decide before the first outside contribution |
 | Q3 | Who is the human reviewer for `unsafe`, the log format, replication and transactions? | | Nobody yet, so nothing in those areas can merge |
 | Q4 | Which hardware hosts the public benchmarks? | The 64-core target needs a 64-core machine. Cloud instances add noise; some hide the CPU counters [profiling](../spec/13-profiling.md) needs | |
-| Q5 | Should Ultimate adopt ramdb as its default cache and queue at 0.3? | | No dependency until 0.3 passes its gate |
-
-### The name
-
-| Place | State |
-|---|---|
-| crates.io `ramdb` | **Taken 2026-12-18** by an [embedded, RAM-resident key-value store](https://github.com/thruputchain/ramdb), actively released. Same category as ramdb |
-| npm `ramdb` | Taken, last touched 2022 |
-| GitHub `ramdb` | Taken by a user account with no public repositories |
-| PyPI, Docker Hub `ramdb` | Free |
-| `ramdb.com`, `.org`, `.net`, `.dev` | Registered |
-| `ramdb.io`, `.ai`, `.sh` | No registration found |
-| crates.io `ramdb-server`, `ramdb-core`, `ramdb-cli`; GitHub `ramdb-io`, `ramdb-rs` | Free |
-
-The crate matters most: `cargo add ramdb` would install someone else's database. Rename now, while it is free to do so, or publish under prefixed names and accept the confusion.
+| Q5 | Should Ultimate adopt Argali as its default cache and queue at 0.3? | | No dependency until 0.3 passes its gate |
 
 ## Gaps and conflicts in the founding spec
 
@@ -40,7 +25,7 @@ The crate matters most: `cargo add ramdb` would install someone else's database.
 | Q14 | "A regression over 3% blocks the merge", but wall-clock noise can exceed 3% | Block on instruction, allocation and byte counts. Track wall clock nightly on fixed hardware: [PRF-5](../spec/12-performance.md#rules) |
 | Q15 | 0.5 adds `durable` on a majority, but its gate is simulation only. Jepsen-style tests are 0.4's gate, before majority writes exist | Run the Jepsen-style suite again as part of the 0.5 gate |
 | Q16 | These have no release: TLS, ACLs, metrics, tracing, MCP server, `import`, `doctor`, bindings beyond the embedded library, JCache client, GitHub Action, Testcontainers | Password, TLS and metrics in 0.1, ACLs in 0.2, the rest by demand |
-| Q17 | ramdb Console includes backups, but no backup feature is specified | Snapshot copies to S3-compatible storage, specified before 0.4 |
+| Q17 | Argali Console includes backups, but no backup feature is specified | Snapshot copies to S3-compatible storage, specified before 0.4 |
 | Q18 | The architecture diagram did not survive the paste into this repo | Redrawn from the text in the [architecture spec](../spec/01-architecture.md). Compare with the original |
 
 ## Technical, settled by experiment

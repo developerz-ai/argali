@@ -1,6 +1,8 @@
-# ⚡ ramdb
+# 🐏 Argali
 
 **An in-memory data store in Rust that speaks the Redis protocol, uses every core, and runs the same from a unit test to a production cluster.** MIT, every feature in the open repository.
+
+The argali is the largest wild sheep on Earth: the biggest ram there is.
 
 > 🚧 **Status, 2027-01: design stage.** This repo holds the specification and the agent setup. There is nothing to install yet, and every performance number below is a target, not a measurement.
 
@@ -15,11 +17,11 @@
 ## What it will feel like
 
 ```bash
-ramdb                           # a server on localhost:6379, tuned to the machine
-ramdb dev                       # one shared dev server; prints this project's REDIS_URL
-ramdb run -- npm test           # a throwaway database for one command
-ramdb import redis://host       # copy live data from Redis or Valkey
-ramdb doctor                    # find problems and print the fix
+argali                           # a server on localhost:6379, tuned to the machine
+argali dev                       # one shared dev server; prints this project's REDIS_URL
+argali run -- npm test           # a throwaway database for one command
+argali import redis://host       # copy live data from Redis or Valkey
+argali doctor                    # find problems and print the fix
 ```
 
 ## Targets
@@ -53,7 +55,7 @@ How each one gets proved: [performance spec](docs/spec/12-performance.md).
 
 - You need SQL, or a long-term system of record. RAM is the home of the data here.
 - You need Hazelcast or Coherence wire compatibility.
-- You need something today. Use [Valkey](https://valkey.io): it is BSD-licensed, mature, and the bar ramdb is measured against.
+- You need something today. Use [Valkey](https://valkey.io): it is BSD-licensed, mature, and the bar Argali is measured against.
 
 ## Built and maintained by agents
 
@@ -63,4 +65,4 @@ AI agents write most of the code, under rules that assume they make mistakes: a 
 
 [MIT](LICENSE.md). Contributions need a [DCO](https://developercertificate.org/) sign-off and no contributor license agreement.
 
-ramdb is independent and not affiliated with Redis Ltd., the Valkey project or any other project named here. Redis is a registered trademark of Redis Ltd.
+Argali is independent and not affiliated with Redis Ltd., the Valkey project or any other project named here. Redis is a registered trademark of Redis Ltd.
